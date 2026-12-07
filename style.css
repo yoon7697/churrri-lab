@@ -17,3 +17,5 @@
 
 
 
+
+.survival-visual{display:grid;place-items:center;background:radial-gradient(ellipse at top right,#514032,#151218 75%)}.survival-hand{display:flex;align-items:center;justify-content:center;height:100%;padding:22px 0;color:#352619}.survival-hand b{display:grid;place-content:center;text-align:center;width:58px;height:79px;background:#ddc596;border:3px double #776144;border-radius:7px;font:700 30px/1 Georgia,serif;box-shadow:0 4px 9px #08060966}.survival-hand small{font-size:18px}.survival-hand b:first-child{transform:rotate(-13deg) translateY(6px)}.survival-hand b:last-child{transform:rotate(13deg) translateY(6px)}
